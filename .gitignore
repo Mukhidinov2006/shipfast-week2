@@ -2,3 +2,7 @@
 __pycache__/
 out/
 *.pyc
+
+data/
+history.bundle
+.pytest_cache/
